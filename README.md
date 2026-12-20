@@ -1,4 +1,6 @@
-# Research Literature Explorer
+# Research Literature Explorer v1.0.0
+
+[変更履歴](CHANGELOG.md) ｜ [操作ガイド](docs/guide.md) ｜ [ソースコード](https://github.com/TSUBAKI0531/research-literature-explorer)
 
 月別の文献索引を検索し、読み返したい論文の全出典をCSVに保存するWindows用ローカルアプリです。1回に1か月分のJSONを読み込みます。文献サイトへの検索や日報ファイルへのアクセスは行いません。
 
@@ -35,4 +37,4 @@ uv run --offline --no-sync python -B -m unittest test_acceptance cases54 test_pa
 
 研究に利用した場合は、[引用情報](CITATION.cff) を参考に、使用した版を明記していただけると幸いです。引用は任意です。
 
-> TSUBAKI0531. Research Literature Explorer (version 0.1.0-rc1) [Computer software].
+> TSUBAKI0531. Research Literature Explorer (version 1.0.0) [Computer software]. https://github.com/TSUBAKI0531/research-literature-explorer
