@@ -1,0 +1,7 @@
+[project]
+license = "MIT"
+license-files = ["LICENSE"]
+name="research-literature-explorer"
+version="0.1.0"
+requires-python=">=3.14,<3.15"
+dependencies=["streamlit==1.68.0"]

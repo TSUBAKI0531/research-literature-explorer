@@ -1,0 +1,56 @@
+{
+  "month": "2026-10",
+  "papers": [
+    {
+      "title": "Alpha, \"Demo\"\nPart 2",
+      "journal": "Journal A",
+      "publication_date": "2026-10-02",
+      "ids": [
+        "pmid:1001",
+        "doi:10.0000/demo-a"
+      ],
+      "source": "Demo",
+      "added": false,
+      "themes": [
+        "cart",
+        "tcell_ai"
+      ],
+      "references": [
+        {
+          "day": "2026-10-02",
+          "file": "daily/cart/2026-10/daily_cart_papers_20261002.json",
+          "row": 1,
+          "in_original": true
+        },
+        {
+          "day": "2026-10-02",
+          "file": "daily/tcell_ai/2026-10/daily_tcell_ai_papers_20261002.json",
+          "row": 1,
+          "in_original": true
+        }
+      ]
+    },
+    {
+      "title": "Beta",
+      "journal": "Journal B",
+      "publication_date": "2026-10-01",
+      "ids": [
+        "pmid:1002",
+        "doi:10.0000/demo-b"
+      ],
+      "source": "Demo",
+      "added": true,
+      "themes": [
+        "cart"
+      ],
+      "references": [
+        {
+          "day": "2026-10-05",
+          "file": "daily/cart/2026-10/daily_cart_papers_20261005.json",
+          "row": 1,
+          "in_original": false
+        }
+      ]
+    }
+  ]
+}
